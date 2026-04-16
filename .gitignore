@@ -1,0 +1,20 @@
+# Obsidian workspace state (per-machine)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Python (for any tools/ scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
